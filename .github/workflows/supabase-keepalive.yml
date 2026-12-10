@@ -6,7 +6,7 @@ name: Supabase keep-alive
 
 on:
   schedule:
-    - cron: '17 12 * * *'   # todos los días, 12:17 UTC (09:17 en Argentina)
+    - cron: '17 */6 * * *'   # cada 6 horas (00:17, 06:17, 12:17 y 18:17 UTC)
   workflow_dispatch:         # permite correrlo a mano desde la pestaña Actions
 
 jobs:
