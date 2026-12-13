@@ -60,19 +60,20 @@
 }
 
 /* ---------- Gorro de Papá Noel sobre el logo del header ---------- */
-.sky-logo-mark { position: relative; }
-.xmas-on .sky-logo-mark::after {
-  content: "";
-  position: absolute;
-  left: -7px;
-  top: -9px;
+/* Es un elemento aparte (por encima de las luces) que JS ubica sobre el logo. */
+.xmas-hat {
+  position: fixed;
+  left: 0;
+  top: 0;
   width: 40px;
   height: 32px;
   pointer-events: none;
-  transform: rotate(-14deg);
+  z-index: 52;
+  display: none;
   transform-origin: 50% 100%;
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 32'%3E%3Cpath d='M5 24C5 11 14 3 24 4c7 1 11 6 12 13l-5 7z' fill='%23C42B55'/%3E%3Cpath d='M9 22c0-9 6-15 14-15-6 3-9 9-9 15z' fill='%23E0446F' opacity='.6'/%3E%3Crect x='1.5' y='22' width='33' height='8' rx='4' fill='%23FFFBFD' stroke='%23F6C6DA'/%3E%3Ccircle cx='36' cy='17' r='4.2' fill='%23FFFBFD' stroke='%23F6C6DA'/%3E%3C/svg%3E") center / contain no-repeat;
 }
+.xmas-on .xmas-hat.xmas-placed { display: block; }
 
 /* ---------- Botón para encender / apagar ---------- */
 .xmas-toggle {

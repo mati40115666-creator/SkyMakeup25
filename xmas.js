@@ -125,19 +125,25 @@
     }
     lights.innerHTML = html;
 
-    // Hueco en la guirnalda sobre el logo, para que el gorro no quede cruzado por el cable.
-    var mask = '';
+    placeHat();
+  }
+
+  /* Gorro: elemento propio por encima de las luces, ubicado sobre el logo del header. */
+  var hat = document.createElement('div');
+  hat.className = 'xmas-hat';
+  hat.setAttribute('aria-hidden', 'true');
+
+  function placeHat() {
     var logo = document.querySelector('.sky-logo-mark');
-    if (logo) {
-      var r = logo.getBoundingClientRect();
-      if (r.width) {
-        var a = Math.max(0, Math.round(r.left - 8));
-        var b = Math.round(r.right + 12);
-        mask = 'linear-gradient(to right,#000 0,#000 ' + a + 'px,transparent ' + a + 'px,transparent ' + b + 'px,#000 ' + b + 'px)';
-      }
-    }
-    lights.style.webkitMaskImage = mask;
-    lights.style.maskImage = mask;
+    var r = logo ? logo.getBoundingClientRect() : null;
+    if (!r || !r.width) { hat.classList.remove('xmas-placed'); return; }
+    var s = r.width / 52;                       // escala si el logo cambia de tamaño
+    hat.style.width = (40 * s) + 'px';
+    hat.style.height = (32 * s) + 'px';
+    hat.style.left = (r.left - 7 * s) + 'px';
+    hat.style.top = (r.top - 9 * s) + 'px';
+    hat.style.transform = 'rotate(-14deg)';
+    hat.classList.add('xmas-placed');
   }
 
   /* ====================== Botón ====================== */
@@ -164,6 +170,7 @@
   /* ====================== Arranque ====================== */
   document.body.appendChild(canvas);
   document.body.appendChild(lights);
+  document.body.appendChild(hat);
   document.body.appendChild(btn);
   layoutLights();
   apply();
