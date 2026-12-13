@@ -1,0 +1,125 @@
+/* Sky Makeup — efectos navideños (ver xmas.js).
+   Todo es decorativo: nada de esto recibe clics (pointer-events: none),
+   salvo el botón para encender/apagar de la esquina inferior izquierda. */
+
+/* ---------- Nieve (canvas) ---------- */
+.xmas-snow {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 40;            /* debajo del header (50), del carrito (80+) y de sus capas */
+  display: none;
+}
+.xmas-on .xmas-snow { display: block; }
+
+/* ---------- Guirnalda de luces en el borde superior del header ---------- */
+.xmas-lights {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 22px;
+  pointer-events: none;
+  z-index: 51;            /* justo arriba del header (50) */
+  display: none;
+  background-repeat: repeat-x;
+  background-position: 0 0;
+}
+.xmas-on .xmas-lights { display: block; }
+
+.xmas-bulb {
+  position: absolute;
+  top: 6px;
+  width: 7px;
+  height: 10px;
+  margin-left: -3.5px;
+  border-radius: 50% 50% 50% 50% / 35% 35% 65% 65%;
+  background: var(--c);
+  box-shadow: 0 0 6px 1px var(--c);
+  animation: xmas-twinkle 2.4s ease-in-out infinite;
+}
+.xmas-bulb:nth-child(3n) { animation-duration: 3.1s; }
+.xmas-bulb:nth-child(4n) { animation-duration: 1.9s; }
+/* casquillo del foquito */
+.xmas-bulb::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -2px;
+  width: 4px;
+  height: 3px;
+  margin-left: -2px;
+  border-radius: 1px;
+  background: #7A4A62;
+}
+@keyframes xmas-twinkle {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: .45; }
+}
+
+/* ---------- Gorro de Papá Noel sobre el logo del header ---------- */
+.sky-logo-mark { position: relative; }
+.xmas-on .sky-logo-mark::after {
+  content: "";
+  position: absolute;
+  left: -7px;
+  top: -9px;
+  width: 40px;
+  height: 32px;
+  pointer-events: none;
+  transform: rotate(-14deg);
+  transform-origin: 50% 100%;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 32'%3E%3Cpath d='M5 24C5 11 14 3 24 4c7 1 11 6 12 13l-5 7z' fill='%23C42B55'/%3E%3Cpath d='M9 22c0-9 6-15 14-15-6 3-9 9-9 15z' fill='%23E0446F' opacity='.6'/%3E%3Crect x='1.5' y='22' width='33' height='8' rx='4' fill='%23FFFBFD' stroke='%23F6C6DA'/%3E%3Ccircle cx='36' cy='17' r='4.2' fill='%23FFFBFD' stroke='%23F6C6DA'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* ---------- Botón para encender / apagar ---------- */
+.xmas-toggle {
+  position: fixed;
+  left: 18px;
+  bottom: 18px;
+  z-index: 80;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1.5px solid rgba(168, 42, 99, .35);
+  background: var(--crema, #FFFBFD);
+  color: var(--frambuesa, #A82A63);
+  font-size: 1.15rem;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 4px 14px rgba(94, 20, 54, .16);
+  transition: transform .15s, background .15s, color .15s, opacity .15s;
+  -webkit-tap-highlight-color: transparent;
+}
+.xmas-toggle:hover { transform: scale(1.07); }
+.xmas-toggle:focus-visible { outline: 3px solid var(--chicle, #F26BA5); outline-offset: 3px; }
+.xmas-toggle[aria-pressed="true"] {
+  background: var(--frambuesa, #A82A63);
+  color: #fff;
+  border-color: var(--frambuesa, #A82A63);
+}
+/* apagado: copo tachado */
+.xmas-toggle[aria-pressed="false"] { opacity: .85; }
+.xmas-toggle[aria-pressed="false"]::after {
+  content: "";
+  position: absolute;
+  width: 24px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--frambuesa, #A82A63);
+  transform: rotate(-45deg);
+}
+@media (max-width: 520px) {
+  .xmas-toggle { left: 14px; bottom: 14px; width: 38px; height: 38px; font-size: 1.05rem; }
+}
+
+/* Si la persona pidió "reducir movimiento": luces fijas (la nieve ni arranca). */
+@media (prefers-reduced-motion: reduce) {
+  .xmas-bulb { animation: none; }
+  .xmas-toggle { transition: none; }
+}
