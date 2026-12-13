@@ -75,6 +75,99 @@
 }
 .xmas-on .xmas-hat.xmas-placed { display: block; }
 
+/* ---------- Pinos y estrellas en el hero (decorativos) ---------- */
+.xmas-on .sky-hero { position: relative; overflow: hidden; }
+.xmas-on .sky-hero::before,
+.xmas-on .sky-hero::after {
+  content: "";
+  position: absolute;
+  top: 40px;
+  width: 220px;
+  height: 165px;
+  pointer-events: none;
+  background-repeat: no-repeat;
+  background-size: contain;
+  animation: xmas-glow 3.2s ease-in-out infinite;
+}
+.xmas-on .sky-hero::before { left: 3%; background-image: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20150'%3E%3Cg%20transform='translate%2870%2042%29%20scale%281.0%29'%3E%3Crect%20x='-4'%20y='78'%20width='8'%20height='12'%20rx='1.5'%20fill='%237A4A62'/%3E%3Cpath%20d='M0%2036%20L26%2080%20L-26%2080Z'%20fill='%23E0446F'/%3E%3Cpath%20d='M0%2018%20L21%2056%20L-21%2056Z'%20fill='%23F26BA5'/%3E%3Cpath%20d='M0%200%20L16%2034%20L-16%2034Z'%20fill='%23F48FB8'/%3E%3Cpath%20d='M0%20-14%20l3.2%207%207.4%201%20-5.4%205.2%201.4%207.4%20-6.6%20-3.6%20-6.6%203.6%201.4%20-7.4%20-5.4%20-5.2%207.4%20-1z'%20fill='%23FFC857'/%3E%3Ccircle%20cx='-6'%20cy='26'%20r='2.4'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='7'%20cy='47'%20r='2.4'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='-10'%20cy='68'%20r='2.4'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='12'%20cy='72'%20r='2.4'%20fill='%23FFC857'/%3E%3C/g%3E%3Cg%20transform='translate%28142%2082%29%20scale%280.62%29'%3E%3Crect%20x='-4'%20y='78'%20width='8'%20height='12'%20rx='1.5'%20fill='%237A4A62'/%3E%3Cpath%20d='M0%2036%20L26%2080%20L-26%2080Z'%20fill='%23F26BA5'/%3E%3Cpath%20d='M0%2018%20L21%2056%20L-21%2056Z'%20fill='%23F48FB8'/%3E%3Cpath%20d='M0%200%20L16%2034%20L-16%2034Z'%20fill='%23FFB6D3'/%3E%3Cpath%20d='M0%20-14%20l3.2%207%207.4%201%20-5.4%205.2%201.4%207.4%20-6.6%20-3.6%20-6.6%203.6%201.4%20-7.4%20-5.4%20-5.2%207.4%20-1z'%20fill='%23FFC857'/%3E%3Ccircle%20cx='-6'%20cy='26'%20r='2.4'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='7'%20cy='47'%20r='2.4'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='-10'%20cy='68'%20r='2.4'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='12'%20cy='72'%20r='2.4'%20fill='%23FFC857'/%3E%3C/g%3E%3Cpath%20transform='translate%2820%2030%29%20scale%281.4%29'%20d='M0%20-6%20L1.6%20-1.6%206%200%201.6%201.6%200%206%20-1.6%201.6%20-6%200%20-1.6%20-1.6Z'%20fill='%23FFC857'/%3E%3Cpath%20transform='translate%28176%2034%29%20scale%281.0%29'%20d='M0%20-6%20L1.6%20-1.6%206%200%201.6%201.6%200%206%20-1.6%201.6%20-6%200%20-1.6%20-1.6Z'%20fill='%23FFFBFD'/%3E%3Cpath%20transform='translate%2828%20110%29%20scale%280.9%29'%20d='M0%20-6%20L1.6%20-1.6%206%200%201.6%201.6%200%206%20-1.6%201.6%20-6%200%20-1.6%20-1.6Z'%20fill='%23FFFBFD'/%3E%3Cpath%20transform='translate%28122%2028%29%20scale%280.8%29'%20d='M0%20-6%20L1.6%20-1.6%206%200%201.6%201.6%200%206%20-1.6%201.6%20-6%200%20-1.6%20-1.6Z'%20fill='%23FFC857'/%3E%3C/svg%3E"); }
+.xmas-on .sky-hero::after  { right: 3%; background-image: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20150'%3E%3Cg%20transform='translate%28130%2042%29%20scale%281.0%29'%3E%3Crect%20x='-4'%20y='78'%20width='8'%20height='12'%20rx='1.5'%20fill='%237A4A62'/%3E%3Cpath%20d='M0%2036%20L26%2080%20L-26%2080Z'%20fill='%23E0446F'/%3E%3Cpath%20d='M0%2018%20L21%2056%20L-21%2056Z'%20fill='%23F26BA5'/%3E%3Cpath%20d='M0%200%20L16%2034%20L-16%2034Z'%20fill='%23F48FB8'/%3E%3Cpath%20d='M0%20-14%20l3.2%207%207.4%201%20-5.4%205.2%201.4%207.4%20-6.6%20-3.6%20-6.6%203.6%201.4%20-7.4%20-5.4%20-5.2%207.4%20-1z'%20fill='%23FFC857'/%3E%3Ccircle%20cx='-6'%20cy='26'%20r='2.4'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='7'%20cy='47'%20r='2.4'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='-10'%20cy='68'%20r='2.4'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='12'%20cy='72'%20r='2.4'%20fill='%23FFC857'/%3E%3C/g%3E%3Cg%20transform='translate%2858%2082%29%20scale%280.62%29'%3E%3Crect%20x='-4'%20y='78'%20width='8'%20height='12'%20rx='1.5'%20fill='%237A4A62'/%3E%3Cpath%20d='M0%2036%20L26%2080%20L-26%2080Z'%20fill='%23F26BA5'/%3E%3Cpath%20d='M0%2018%20L21%2056%20L-21%2056Z'%20fill='%23F48FB8'/%3E%3Cpath%20d='M0%200%20L16%2034%20L-16%2034Z'%20fill='%23FFB6D3'/%3E%3Cpath%20d='M0%20-14%20l3.2%207%207.4%201%20-5.4%205.2%201.4%207.4%20-6.6%20-3.6%20-6.6%203.6%201.4%20-7.4%20-5.4%20-5.2%207.4%20-1z'%20fill='%23FFC857'/%3E%3Ccircle%20cx='-6'%20cy='26'%20r='2.4'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='7'%20cy='47'%20r='2.4'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='-10'%20cy='68'%20r='2.4'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='12'%20cy='72'%20r='2.4'%20fill='%23FFC857'/%3E%3C/g%3E%3Cpath%20transform='translate%28180%2030%29%20scale%281.4%29'%20d='M0%20-6%20L1.6%20-1.6%206%200%201.6%201.6%200%206%20-1.6%201.6%20-6%200%20-1.6%20-1.6Z'%20fill='%23FFC857'/%3E%3Cpath%20transform='translate%2824%2034%29%20scale%281.0%29'%20d='M0%20-6%20L1.6%20-1.6%206%200%201.6%201.6%200%206%20-1.6%201.6%20-6%200%20-1.6%20-1.6Z'%20fill='%23FFFBFD'/%3E%3Cpath%20transform='translate%28172%20112%29%20scale%280.9%29'%20d='M0%20-6%20L1.6%20-1.6%206%200%201.6%201.6%200%206%20-1.6%201.6%20-6%200%20-1.6%20-1.6Z'%20fill='%23FFFBFD'/%3E%3Cpath%20transform='translate%2880%2026%29%20scale%280.8%29'%20d='M0%20-6%20L1.6%20-1.6%206%200%201.6%201.6%200%206%20-1.6%201.6%20-6%200%20-1.6%20-1.6Z'%20fill='%23FFC857'/%3E%3C/svg%3E"); animation-delay: -1.6s; }
+@keyframes xmas-glow {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: .72; }
+}
+.sky-hero > * { position: relative; z-index: 1; }
+/* Pantallas chicas: en vez de pinos a los costados (taparían el texto), una hilera
+   chica en el flujo de la página, debajo de los botones. No se superpone con nada. */
+@media (max-width: 1100px) {
+  .xmas-on .sky-hero::before { display: none; }
+  .xmas-on .sky-hero::after {
+    position: static;
+    display: block;
+    width: 220px;
+    height: 77px;
+    margin: 26px auto 0;
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20240%2084'%3E%3Cg%20transform='translate%2830%2047%29%20scale%280.4%29'%3E%3Crect%20x='-4'%20y='78'%20width='8'%20height='12'%20rx='1.5'%20fill='%237A4A62'/%3E%3Cpath%20d='M0%2036%20L26%2080%20L-26%2080Z'%20fill='%23F26BA5'/%3E%3Cpath%20d='M0%2018%20L21%2056%20L-21%2056Z'%20fill='%23F48FB8'/%3E%3Cpath%20d='M0%200%20L16%2034%20L-16%2034Z'%20fill='%23FFB6D3'/%3E%3Cpath%20d='M0%20-14%20l3.2%207%207.4%201%20-5.4%205.2%201.4%207.4%20-6.6%20-3.6%20-6.6%203.6%201.4%20-7.4%20-5.4%20-5.2%207.4%20-1z'%20fill='%23FFC857'/%3E%3Ccircle%20cx='-6'%20cy='26'%20r='2.6'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='7'%20cy='47'%20r='2.6'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='-10'%20cy='68'%20r='2.6'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='12'%20cy='72'%20r='2.6'%20fill='%23FFC857'/%3E%3C/g%3E%3Cg%20transform='translate%28210%2047%29%20scale%280.4%29'%3E%3Crect%20x='-4'%20y='78'%20width='8'%20height='12'%20rx='1.5'%20fill='%237A4A62'/%3E%3Cpath%20d='M0%2036%20L26%2080%20L-26%2080Z'%20fill='%23F26BA5'/%3E%3Cpath%20d='M0%2018%20L21%2056%20L-21%2056Z'%20fill='%23F48FB8'/%3E%3Cpath%20d='M0%200%20L16%2034%20L-16%2034Z'%20fill='%23FFB6D3'/%3E%3Cpath%20d='M0%20-14%20l3.2%207%207.4%201%20-5.4%205.2%201.4%207.4%20-6.6%20-3.6%20-6.6%203.6%201.4%20-7.4%20-5.4%20-5.2%207.4%20-1z'%20fill='%23FFC857'/%3E%3Ccircle%20cx='-6'%20cy='26'%20r='2.6'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='7'%20cy='47'%20r='2.6'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='-10'%20cy='68'%20r='2.6'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='12'%20cy='72'%20r='2.6'%20fill='%23FFC857'/%3E%3C/g%3E%3Cg%20transform='translate%2872%2036%29%20scale%280.5%29'%3E%3Crect%20x='-4'%20y='78'%20width='8'%20height='12'%20rx='1.5'%20fill='%237A4A62'/%3E%3Cpath%20d='M0%2036%20L26%2080%20L-26%2080Z'%20fill='%23E0446F'/%3E%3Cpath%20d='M0%2018%20L21%2056%20L-21%2056Z'%20fill='%23F26BA5'/%3E%3Cpath%20d='M0%200%20L16%2034%20L-16%2034Z'%20fill='%23F48FB8'/%3E%3Cpath%20d='M0%20-14%20l3.2%207%207.4%201%20-5.4%205.2%201.4%207.4%20-6.6%20-3.6%20-6.6%203.6%201.4%20-7.4%20-5.4%20-5.2%207.4%20-1z'%20fill='%23FFC857'/%3E%3Ccircle%20cx='-6'%20cy='26'%20r='2.6'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='7'%20cy='47'%20r='2.6'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='-10'%20cy='68'%20r='2.6'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='12'%20cy='72'%20r='2.6'%20fill='%23FFC857'/%3E%3C/g%3E%3Cg%20transform='translate%28168%2036%29%20scale%280.5%29'%3E%3Crect%20x='-4'%20y='78'%20width='8'%20height='12'%20rx='1.5'%20fill='%237A4A62'/%3E%3Cpath%20d='M0%2036%20L26%2080%20L-26%2080Z'%20fill='%23E0446F'/%3E%3Cpath%20d='M0%2018%20L21%2056%20L-21%2056Z'%20fill='%23F26BA5'/%3E%3Cpath%20d='M0%200%20L16%2034%20L-16%2034Z'%20fill='%23F48FB8'/%3E%3Cpath%20d='M0%20-14%20l3.2%207%207.4%201%20-5.4%205.2%201.4%207.4%20-6.6%20-3.6%20-6.6%203.6%201.4%20-7.4%20-5.4%20-5.2%207.4%20-1z'%20fill='%23FFC857'/%3E%3Ccircle%20cx='-6'%20cy='26'%20r='2.6'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='7'%20cy='47'%20r='2.6'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='-10'%20cy='68'%20r='2.6'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='12'%20cy='72'%20r='2.6'%20fill='%23FFC857'/%3E%3C/g%3E%3Cg%20transform='translate%28120%2016%29%20scale%280.72%29'%3E%3Crect%20x='-4'%20y='78'%20width='8'%20height='12'%20rx='1.5'%20fill='%237A4A62'/%3E%3Cpath%20d='M0%2036%20L26%2080%20L-26%2080Z'%20fill='%23E0446F'/%3E%3Cpath%20d='M0%2018%20L21%2056%20L-21%2056Z'%20fill='%23F26BA5'/%3E%3Cpath%20d='M0%200%20L16%2034%20L-16%2034Z'%20fill='%23F48FB8'/%3E%3Cpath%20d='M0%20-14%20l3.2%207%207.4%201%20-5.4%205.2%201.4%207.4%20-6.6%20-3.6%20-6.6%203.6%201.4%20-7.4%20-5.4%20-5.2%207.4%20-1z'%20fill='%23FFC857'/%3E%3Ccircle%20cx='-6'%20cy='26'%20r='2.6'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='7'%20cy='47'%20r='2.6'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='-10'%20cy='68'%20r='2.6'%20fill='%23FFFBFD'/%3E%3Ccircle%20cx='12'%20cy='72'%20r='2.6'%20fill='%23FFC857'/%3E%3C/g%3E%3Cpath%20transform='translate%288%2018%29%20scale%281.1%29'%20d='M0%20-6%20L1.6%20-1.6%206%200%201.6%201.6%200%206%20-1.6%201.6%20-6%200%20-1.6%20-1.6Z'%20fill='%23FFC857'/%3E%3Cpath%20transform='translate%28232%2020%29%20scale%281.1%29'%20d='M0%20-6%20L1.6%20-1.6%206%200%201.6%201.6%200%206%20-1.6%201.6%20-6%200%20-1.6%20-1.6Z'%20fill='%23FFC857'/%3E%3Cpath%20transform='translate%2852%2010%29%20scale%280.8%29'%20d='M0%20-6%20L1.6%20-1.6%206%200%201.6%201.6%200%206%20-1.6%201.6%20-6%200%20-1.6%20-1.6Z'%20fill='%23FFFBFD'/%3E%3Cpath%20transform='translate%28190%208%29%20scale%280.8%29'%20d='M0%20-6%20L1.6%20-1.6%206%200%201.6%201.6%200%206%20-1.6%201.6%20-6%200%20-1.6%20-1.6Z'%20fill='%23FFFBFD'/%3E%3Cpath%20transform='translate%2896%206%29%20scale%280.7%29'%20d='M0%20-6%20L1.6%20-1.6%206%200%201.6%201.6%200%206%20-1.6%201.6%20-6%200%20-1.6%20-1.6Z'%20fill='%23FFC857'/%3E%3Cpath%20transform='translate%28146%2010%29%20scale%280.7%29'%20d='M0%20-6%20L1.6%20-1.6%206%200%201.6%201.6%200%206%20-1.6%201.6%20-6%200%20-1.6%20-1.6Z'%20fill='%23FFC857'/%3E%3C/svg%3E");
+  }
+  .xmas-on .sky-hero { padding-bottom: 34px !important; }
+}
+
+/* ---------- Banner "Regalá Sky Makeup" ---------- */
+.xmas-banner {
+  display: none;
+  background: linear-gradient(95deg, #FFF3F7, #FBD3E4 50%, #FFF3F7);
+  border-bottom: 1px solid rgba(242, 107, 165, .25);
+  padding: 22px 20px;
+  text-align: center;
+}
+.xmas-on .xmas-banner { display: block; }
+.xmas-banner-inner {
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px 22px;
+  flex-wrap: wrap;
+}
+.xmas-banner-text {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--ciruela, #3E2233);
+  line-height: 1.2;
+}
+.xmas-banner-text small {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--font-body);
+  font-size: .92rem;
+  color: var(--ciruela-60, #7A4A62);
+}
+.xmas-banner-btn {
+  display: inline-block;
+  padding: 11px 22px;
+  border-radius: 999px;
+  background: var(--frambuesa, #A82A63);
+  color: #fff;
+  font-weight: 600;
+  font-size: .95rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.xmas-banner-btn:focus-visible { outline: 3px solid var(--chicle, #F26BA5); outline-offset: 3px; }
+
+/* ---------- Moño en el botón del carrito ---------- */
+.xmas-on .sky-cart-fab::after {
+  content: "";
+  position: absolute;
+  top: -11px;
+  left: -9px;
+  width: 34px;
+  height: 26px;
+  pointer-events: none;
+  transform: rotate(-18deg);
+  background: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2030'%3E%3Cpath%20d='M20%2016%20C10%202%201%206%203%2014%20C5%2022%2014%2020%2020%2016Z'%20fill='%23FFB6D3'%20stroke='%23F26BA5'%20stroke-width='1.2'/%3E%3Cpath%20d='M20%2016%20C30%202%2039%206%2037%2014%20C35%2022%2026%2020%2020%2016Z'%20fill='%23FFB6D3'%20stroke='%23F26BA5'%20stroke-width='1.2'/%3E%3Ccircle%20cx='20'%20cy='16'%20r='4'%20fill='%23FFC857'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
 /* ---------- Botón para encender / apagar ---------- */
 .xmas-toggle {
   position: fixed;
@@ -122,5 +215,6 @@
 /* Si la persona pidió "reducir movimiento": luces fijas (la nieve ni arranca). */
 @media (prefers-reduced-motion: reduce) {
   .xmas-bulb { animation: none; }
+  .xmas-on .sky-hero::before, .xmas-on .sky-hero::after { animation: none; }
   .xmas-toggle { transition: none; }
 }

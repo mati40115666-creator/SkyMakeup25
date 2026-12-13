@@ -567,7 +567,7 @@ function Storefront() {
       </header>
 
       {/* Hero */}
-      <section style={{ padding: '84px 0 60px', textAlign: 'center' }}>
+      <section className="sky-hero" style={{ padding: '84px 0 60px', textAlign: 'center' }}>
         <div style={wrap}>
           <Eyebrow>Skincare &amp; Makeup · Santa Fe</Eyebrow>
           <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 'var(--fs-hero)', lineHeight: 1.08, letterSpacing: '-.01em', maxWidth: '16ch', margin: '26px auto 22px' }}>
@@ -584,6 +584,13 @@ function Storefront() {
       </section>
 
       <Marquee items={['🚚 Envíos al instante', '📍 Retiro en zona', '💖 Productos aprobados', '💳 Pago por transferencia', '🚚 Envíos al instante', '📍 Retiro en zona', '💖 Productos aprobados', '💳 Todos los medios de pago']} />
+
+      <div className="xmas-banner">
+        <div className="xmas-banner-inner">
+          <div className="xmas-banner-text">🎁 Regalá Sky Makeup esta Navidad<small>Envíos al instante y retiro en zona</small></div>
+          <a className="xmas-banner-btn" href="#productos">Ver catálogo</a>
+        </div>
+      </div>
 
       {/* Categorías */}
       <section id="categorias" style={{ padding: '80px 0' }}>
@@ -695,7 +702,7 @@ function Storefront() {
 
       {/* Cart FAB */}
       {count > 0 && (
-        <button onClick={() => setOpen(true)} aria-label="Abrir carrito" style={{ position: 'fixed', right: '22px', bottom: '22px', zIndex: 80, width: '62px', height: '62px', borderRadius: '50%', border: 'none', cursor: 'pointer', background: 'var(--frambuesa)', color: '#fff', fontSize: '1.5rem', boxShadow: 'var(--shadow-fab)', display: 'grid', placeItems: 'center' }}>
+        <button onClick={() => setOpen(true)} aria-label="Abrir carrito" className="sky-cart-fab" style={{ position: 'fixed', right: '22px', bottom: '22px', zIndex: 80, width: '62px', height: '62px', borderRadius: '50%', border: 'none', cursor: 'pointer', background: 'var(--frambuesa)', color: '#fff', fontSize: '1.5rem', boxShadow: 'var(--shadow-fab)', display: 'grid', placeItems: 'center' }}>
           🛍️
           <span style={{ position: 'absolute', top: '-4px', right: '-4px', minWidth: '24px', height: '24px', padding: '0 6px', borderRadius: '999px', background: 'var(--chicle)', color: '#fff', fontSize: '.8rem', fontWeight: 700, display: 'grid', placeItems: 'center', border: '2px solid var(--petalo)' }}>{count}</span>
         </button>
